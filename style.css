@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Open Sans', sans-serif;
+  background-color: #F4F4F4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.container {
+  width: 960px;
+  max-width: 100%;
+  min-height: 600px; 
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  overflow: hidden; 
+  position: relative;
+}
+.form-container {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  width: 50%;
+  transition: all 0.6s ease-in-out;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 360px;
+  padding: 0 20px;
+  gap: 12px;
+  text-align: center;
+}
+.sign-up-container {
+  left: 0;
+  width: 50%;
+  opacity: 0;
+  z-index: 1;
+}
+.sign-in-container {
+  left: 0;
+  width: 50%;
+  opacity: 1;
+  z-index: 2;
+}
+.overlay-container {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 50%;
+  height: 100%;
+  overflow: hidden;
+  transition: transform 0.6s ease-in-out;
+  z-index: 100;
+}
+.overlay {
+  background: #002f6c;
+  color: #fff;
+  position: relative;
+  left: -100%;
+  height: 100%;
+  width: 200%;
+  transform: translateX(0);
+  transition: transform 0.6s ease-in-out;
+}
+.overlay-panel {
+  position: absolute;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 0 40px;
+  width: 50%;
+  height: 100%;
+  text-align: center;
+  transform: translateX(0);
+  transition: transform 0.6s ease-in-out;
+}
+.overlay-left {
+ 
+  transform: translateX(-20%);
+}
+.overlay-right {
+  right: 0;
+  transform: translateX(0);
+}
+.container.right-panel-active .overlay-container {
+  transform: translateX(-100%);
+}
+.container.right-panel-active .sign-up-container {
+  transform: translateX(100%);
+  opacity: 1;
+  z-index: 5;
+  animation: show 0.6s;
+}
+.container.right-panel-active .sign-in-container {
+  transform: translateX(100%);
+  opacity: 0;
+  z-index: 1;
+}
+.container.right-panel-active .overlay {
+  transform: translateX(50%);
+}
+.container.right-panel-active .overlay-left {
+  transform: translateX(0);
+}
+.container.right-panel-active .overlay-right {
+  transform: translateX(20%);
+}
+@keyframes show {
+  0%, 49.99% { opacity: 0; z-index: 1; }
+  50%, 100% { opacity: 1; z-index: 5; }
+}
+.title { font-size: 28px; font-weight: 700; margin-bottom: 10px; }
+.title-welcome { color: #fff; }
+.title-second { color: #002f6c; }
+.description { font-size: 14px; margin-bottom: 8px; }
+.btn {
+  border-radius: 25px;
+  padding: 10px 50px;
+  cursor: pointer;
+  text-transform: uppercase;
+  font-weight: bold;
+  transition: .3s;
+  border: 2px solid transparent;
+}
+.btn-primary { background: transparent; border-color: #fff; color: #fff; }
+.btn-primary:hover { background: #fff; color: #002f6c; }
+.btn-second { background: #002f6c; color: #fff; border-color: #002f6c; }
+.btn-second:hover { background: transparent; color: #002f6c; }
+
+.forgot-link { text-decoration: none; color: #555; font-size: 13px; margin: 10px 0; }
+.forgot-link:hover { color: #002f6c; }
+.label-input { display: flex; align-items: center; gap: 8px; width: 100%; padding: 8px 12px; border-radius: 20px; border: 1px solid #ccc; background: #f9f9f9; }
+.label-input i { color: #002f6c; }
+input { width: 100%; border: none; outline: none; background: transparent; padding: 8px 4px; }

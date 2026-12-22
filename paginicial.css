@@ -1,0 +1,107 @@
+
+@import url('https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css');
+
+body {
+  background-color: #f4f4f4; 
+  margin: 0; 
+  padding-bottom: 60px; 
+}
+header {
+  background-color: #002f6c; 
+  color: white; 
+  padding: 15px 30px; 
+}
+.topo {
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+}
+header h1 {
+  margin: 0; 
+  font-size: 1.8em; 
+}
+nav a {
+  background-color: #f9c300; 
+  color: #002f6c; 
+  padding: 8px 16px; 
+  border-radius: 20px; 
+  text-decoration: none; 
+  font-weight: bold; 
+}
+section {
+  text-align: center; 
+  margin: 40px auto; 
+  padding: 30px; 
+  max-width: 800px; 
+  background-color: #ffffff; 
+  border-radius: 15px; 
+}
+section h1 {
+  color: #002f6c; 
+  margin-bottom: 15px; 
+}
+section p {
+  font-size: 1.1em; 
+  margin-bottom: 20px; 
+}
+button {
+  background-color: #f9c300; 
+  color: #002f6c; 
+  border: none; 
+  padding: 12px 24px; 
+  border-radius: 25px;
+  font-size: 1em; 
+  font-weight: bold; 
+  cursor: pointer; 
+}
+button:hover {
+  background-color: #ffd700;
+}
+.infos {
+  display: flex; 
+  justify-content: center; 
+  gap: 20px;
+  flex-wrap: wrap; 
+}
+.dados {
+  background-color: #e6f2ff; 
+  padding: 25px; 
+  border-radius: 15px; 
+  width: 300px;
+}
+footer {
+  background-color: #002f6c; 
+  color: white;
+  text-align: center; 
+  padding: 25px;  
+  bottom: 0;  
+  width: 100%; 
+}
+nav .btn-admin {
+  background-color: #f9c300;
+  color: #002f6c;
+  padding: 8px 16px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav .btn-admin:hover {
+  background-color: #ffd700;
+}
+header nav .saudacao{
+  color: #ffffff !important;
+  font-weight: 600 !important;
+  font-size: 1rem !important;
+  padding: 6px 12px !important;
+  border-radius: 14px !important;
+  background: rgba(255, 255, 255, 0.12) !important;
+  border: 1px solid rgba(255, 255, 255, 0.25) !important;
+  line-height: 1 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+}
+header nav{
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
