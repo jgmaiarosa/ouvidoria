@@ -43,7 +43,7 @@ $tipoUsuario = isset($_SESSION['tipo']) ? $_SESSION['tipo'] : 'usuario';
   <section class="reclamar">
     <h1>Fale, nós ouvimos.</h1>
     <p><h3>Registre reclamações, elogios ou dúvidas e acompanhe via protocolo.</h3></p>
-    <p>Basta clicar no botão abaixo para fazer sua manifestação, precisaremos apenas do seu cadastro!</p>
+    <p>Basta clicar no botão abaixo para fazer sua manifestação, precisaremos apenas dos dados da empresa e seu cadastro!</p>
     <a href="manifesto.php"><button>Registrar Reclamação</button></a>
     </section>
      <section class="visualizar">
@@ -58,7 +58,7 @@ $tipoUsuario = isset($_SESSION['tipo']) ? $_SESSION['tipo'] : 'usuario';
     </div>
     <div class="dados">
       <h1>Dados e confiabilidade</h1>
-      <p>Seu nome e e-mail não aparecem na lista pública; só o administrador vê. Denúncias não são publicadas.</p>
+      <p>Protegemos seus dados, certificando de que apenas a empresa citada saiba quem é o autor da manifestação!</p>
     </div>
   </section>
   <footer>

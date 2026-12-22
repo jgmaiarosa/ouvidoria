@@ -6,9 +6,8 @@ $primeiroNome = $logado
     ? ($_SESSION['primeiro_nome'] ?? explode(' ', $_SESSION['nome'])[0])
     : '';
 $tipoUsuario = $logado ? ($_SESSION['tipo'] ?? 'usuario') : '';
-// Lista pública: não mostra quem escreveu, nem as denúncias
-$sql = "SELECT assunto, mensagem, data_envio FROM reclamacoes
-        WHERE assunto NOT LIKE '[denuncia]%'
+$sql = "SELECT id, nome, email, assunto, mensagem, data_envio, status
+        FROM reclamacoes
         ORDER BY data_envio DESC";
 $resultado = mysqli_query($conexao, $sql);
 ?>
@@ -50,6 +49,7 @@ $resultado = mysqli_query($conexao, $sql);
                     <table class="tabela-reclamacoes">
                         <thead>
                             <tr>
+                                <th>Nome do autor</th>
                                 <th>Assunto</th>
                                 <th>Mensagem</th>
                                 <th>Data de envio</th>
@@ -58,6 +58,9 @@ $resultado = mysqli_query($conexao, $sql);
                         <tbody>
                             <?php while ($reclamacao = mysqli_fetch_assoc($resultado)): ?>
                                 <tr class="linha-reclamacao">
+                                    <td class="col-nome">
+                                        <?php echo htmlspecialchars($reclamacao['nome']); ?>
+                                    </td>
                                     <td class="col-assunto">
                                         <?php echo htmlspecialchars($reclamacao['assunto']); ?>
                                     </td>

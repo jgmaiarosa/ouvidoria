@@ -17,10 +17,10 @@ Projeto em grupo do curso de Análise e Desenvolvimento de Sistemas (UNIPÊ), de
 - Consultas preparadas no lugar de texto do usuário colado no SQL (injeção de SQL).
 - Proteção contra envio de formulário por outro site (CSRF).
 - Senha do administrador saiu do código.
-- A lista pública não mostra nomes nem denúncias.
 
 ## O que ainda falta
 
+- A lista pública mostra o nome do autor e também as denúncias, como na versão entregue.
 - O usuário não tem uma tela para acompanhar o protocolo nem ver a resposta.
 - Não há limite de tentativas de login nem recuperação de senha.
 

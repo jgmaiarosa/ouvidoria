@@ -58,7 +58,7 @@ $classe_extra = (isset($_GET['mode']) && $_GET['mode'] == 'cadastro') ? 'right-p
         </label>
         <label class="label-input">
           <i class="fa-solid fa-lock"></i>
-          <input type="password" name="senha" placeholder="Senha (8 ou mais caracteres)" minlength="8" required />
+          <input type="password" name="senha" placeholder="Crie uma senha" required />
         </label>
         <button class="btn btn-second">Registrar</button>
       </form>

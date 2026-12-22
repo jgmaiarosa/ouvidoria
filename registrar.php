@@ -17,8 +17,8 @@ $nome  = campo('nome');
 $email = campo('email');
 $senha = is_string($_POST['senha'] ?? null) ? $_POST['senha'] : '';
 
-if ($nome === '' || !filter_var($email, FILTER_VALIDATE_EMAIL) || strlen($senha) < 8) {
-    voltar('Preencha nome, e-mail válido e senha com 8 caracteres ou mais.');
+if ($nome === '' || !filter_var($email, FILTER_VALIDATE_EMAIL) || $senha === '') {
+    voltar('Preencha nome, e-mail válido e senha.');
 }
 
 $stmt = mysqli_prepare($conexao, 'SELECT id FROM usuarios WHERE email = ?');
